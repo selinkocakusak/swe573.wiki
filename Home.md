@@ -1,5 +1,4 @@
-
-****SWE573 Software Development Practice
+# SWE573 Software Development Practice
 
 * This readme file is created for the SWE573 lecture, for the Software Engineering master's degree at Boğaziçi University.
 
