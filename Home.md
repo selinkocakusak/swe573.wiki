@@ -1,1 +1,1 @@
-There is the link for my learning.
+There is the link for my [learning](https://github.com/selinkocakusak/swe573/wiki/What-I-learned). 
