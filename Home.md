@@ -1,1 +1,1 @@
-s
+There is the link for my learning.
