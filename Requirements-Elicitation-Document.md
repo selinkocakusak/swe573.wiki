@@ -17,4 +17,6 @@ This Project mainly aims to extract scientific documents from Medical Domain and
 
 ### Questionaries
 
-In the early stages of requirements elicitation, questionaries are important to uncover most of the requirements in order to avoid ambiguity, misunderstandings. It consists of open and closed questions. The terms, concepts and boundaries of the domain should be well constructed and understood by the designed and all parties involved. Redundant, conflicting, repeating questions should be avoided. Questions should be well-organized, structured, detail-oriented so that there will be no missing parts. Here is the link for the Questionaries.
+In the early stages of requirements elicitation, questionaries are important to uncover most of the requirements in order to avoid ambiguity, misunderstandings. It consists of open and closed questions. The terms, concepts and boundaries of the domain should be well constructed and understood by the designed and all parties involved. Redundant, conflicting, repeating questions should be avoided. Questions should be well-organized, structured, detail-oriented so that there will be no missing parts.
+
+Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
