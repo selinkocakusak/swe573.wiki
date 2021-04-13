@@ -1,4 +1,5 @@
  * [Home](https://github.com/selinkocakusak/swe573/wiki)
+ * [Time Tracking](https://github.com/selinkocakusak/swe573/wiki/Time-Tracking)
  * [Research](https://github.com/selinkocakusak/swe573/wiki/Research) 🔍
   * Requirements Elicitation
     * [Requirements](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Document)
