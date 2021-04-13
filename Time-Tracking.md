@@ -4,7 +4,7 @@ The table below will represent how much time I spent on each process. It will be
 
 
 
-| No | Task | Duration | Type of work | Status | 
+| No |     Task     | Duration | Type of work |  Status  | 
 | --- | --- | --- | --- |--- |
 | `1` | Profile | 100min.|Setting up profile |In progress |
 | `2` | Wiki | 15min.|Learning Wiki | Done | 
