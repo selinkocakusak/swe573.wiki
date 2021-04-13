@@ -1,4 +1,4 @@
-### Questionnaires
+### Questionaries
 
 1. Who will use this application? 
 <br>1.1. Are they from medical disciplines?
