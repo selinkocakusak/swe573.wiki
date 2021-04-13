@@ -8,5 +8,5 @@
      * [Scenarios](https://github.com/selinkocakusak/swe573/wiki/Scenarios)
      * [Use Case Diagrams](https://github.com/selinkocakusak/swe573/wiki/Use-Case-Diagrams)
      * [Sequence Diagrams](https://github.com/selinkocakusak/swe573/wiki/Sequence-Diagrams)
-
+     * [Mock ups](https://github.com/selinkocakusak/swe573/wiki/Mock-ups)
 
