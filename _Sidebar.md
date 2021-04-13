@@ -4,3 +4,5 @@
   * Requirements Elicitation
     * [Requirements](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Document)
     * [Requirements Questionaries](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionaries)
+   * Requirements Validation
+     * [Scenarios](https://github.com/selinkocakusak/swe573/wiki/Scenarios)
