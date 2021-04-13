@@ -18,3 +18,21 @@ User uses search engine in a correct way. But the application cannot retrieve da
 Query box lists each selection of user and creates a machine language. System gets the exact topic that user entered. System scans the value in PubMed. System shows all the information gathered together related to the topic. The articles found will be shown to user line by line. The total number of articles found also will be shown to user.
 <br>
 
+
+***
+
+**SCENARIO 2** <br>Tagging documents to Application and activity stream<br>
+
+**ACTORS:** <br>User, System, Database
+
+**PRECONDITIONS:** <br>Sign up is needed. For signing up, admin needs to approve. Log in is also required for tagging documents.
+
+**ROLES:** 
+<br>User selects “Tag Docs” tab in the left side of the screen. <br>User tags scientific documents from PubMed.<br> User tags document manually and for non-existing documents, user can tag new documents by “Insert Doc” button.<br> User generates semantic tags associated with URL from Wikidata, for this link field should be filled.<br> User can specify documents by adding abstract, authors, and keywords retrieved from PubMed. Retrieving and connecting to database are through Entrez utilities. <br>After the completion of fields, user can click “submit button”. <br>User is  also informed of new activity in accordance with interest through The W3C Activity Stream. 
+
+**WHAT MIGHT GO WRONG:** 
+<br>User might tag irrelevant for a topic. Then other users have ability to report that kind of tags. The application shall alert admin for these tags.
+<br>A content tagged from Wikidata might be deleted. Then users can report that. The application shall alert admin for unavailability of Wikidata tag.
+
+**SYSTEM STATE ON COMPLETION:**
+<br>System records tags to database. System connects to PubMed database for the tags though Entrez utilities. W3C Activity Stream is active for new tags.
