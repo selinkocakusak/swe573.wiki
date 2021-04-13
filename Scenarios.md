@@ -17,3 +17,4 @@ User uses search engine in a correct way. But the application cannot retrieve da
 **<br> SYSTEM STATE ON COMPLETION:**
 Query box lists each selection of user and creates a machine language. System gets the exact topic that user entered. System scans the value in PubMed. System shows all the information gathered together related to the topic. The articles found will be shown to user line by line. The total number of articles found also will be shown to user.
 <br>
+
