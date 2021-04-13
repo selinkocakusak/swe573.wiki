@@ -1,7 +1,4 @@
 ***
-# Welcome to my first wiki!
-
-
 ## What I learned by creating a GitHub repository
 
 #### First of all, I realized how a GitHub is essential for a developer/designer. It allows developers to have their spaces like Linkedin and share their project as open source. GitHub also provides a version management system that is totally a great idea. Before I was mailing myself all the versions of my programs that I have and for sure, it created confusion. 
