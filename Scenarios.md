@@ -18,7 +18,7 @@ User uses search engine in a correct way. But the application cannot retrieve da
 Query box lists each selection of user and creates a machine language. System gets the exact topic that user entered. System scans the value in PubMed. System shows all the information gathered together related to the topic. The articles found will be shown to user line by line. The total number of articles found also will be shown to user.
 <br>
 
-
+[Use Case Diagrams](https://github.com/selinkocakusak/swe573/wiki/Use-Case-Diagrams)  <br> [Sequence Diagram](https://github.com/selinkocakusak/swe573/wiki/Sequence-Diagrams) <br> [Mock ups](https://github.com/selinkocakusak/swe573/wiki/Mock-ups)
 ***
 
 **SCENARIO 2** <br>Tagging documents to Application and activity stream<br>
@@ -36,3 +36,6 @@ Query box lists each selection of user and creates a machine language. System ge
 
 **SYSTEM STATE ON COMPLETION:**
 <br>System records tags to database. System connects to PubMed database for the tags though Entrez utilities. W3C Activity Stream is active for new tags.
+<br>
+
+[Use Case Diagrams](https://github.com/selinkocakusak/swe573/wiki/Use-Case-Diagrams)  <br> [Sequence Diagram](https://github.com/selinkocakusak/swe573/wiki/Sequence-Diagrams) <br> [Mock ups](https://github.com/selinkocakusak/swe573/wiki/Mock-ups)
