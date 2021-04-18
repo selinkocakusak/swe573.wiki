@@ -11,11 +11,11 @@
 * Onur logs into the system. 
 * He clicks the "Advanced Search" field on the left side of the main page.
 * He clicks on the “All Fields” dropbox menu and selects the "title" label. 
-* Then Onur enters "Peripheral artery disease" in the search box and clicks the "Add" button.
+* Then Onur enters "Dementias" in the search box and clicks the "Add" button.
 * According to the item added, the Query box creates a machine-readable query.
 * He clicks on the "Search" button.
-* The system connects to the PubMed database. Then, the system gives the search topic results in a list. <br> He clicks the total number under the "Results" label for the exact topic.
-* The system redirects to the list of 2,722 results. He observes them and clicks one of the articles for his preference. 
+* The system connects to the PubMed database. Then, the system gives 13,775 topic results in a list. 
+* He observes the list and clicks one of the articles for his preference. 
 * System gets the selection and displays the document. The displayed article is provided with title, abstract, authors, and keywords retrieved from PubMed with Entrez utilities' help.<br> 
 
 **<br>WHAT MIGHT GO WRONG:**
