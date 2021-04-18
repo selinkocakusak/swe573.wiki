@@ -31,7 +31,7 @@
  [Mock up](https://github.com/selinkocakusak/swe573/wiki/Mock-ups)
 ***
 
-**SCENARIO 2 - Tagging documents to Application**<br>
+**SCENARIO 2 - Tagging documents**<br>
 
 **ACTORS:** <br>User, System, Database
 **<br>ROLES:**
@@ -44,8 +44,8 @@
 * System redirects him to the selected document.
 * He chooses "atherosclerosis" from the document keywords.
 * He realizes he needs to tag a document for "atherosclerosis".
-* He fills in the link box with Wikidata URL for "atherosclerosis".
-* He clicks the "Add Tag" field.
+* He clicks the "Add Tag" field
+* He fills in the link box with [Wikidata URL](https://www.wikidata.org/wiki/Q12252367) and keyword box with "atherosclerosis". Then he clicks submit button.
 * System records added tag. 
 
 **WHAT MIGHT GO WRONG:** 
