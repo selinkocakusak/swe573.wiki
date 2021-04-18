@@ -33,7 +33,7 @@
 **ACTORS:** <br>User, System, Database
 **<br>ROLES:**
 <br> Ali is a cardiologist who wants to try tagging articles from PubMed. His tag is about atherosclerosis.<br>
-**PRECONDITIONS:** <br> Logging in with a valid email/username and password is also required for tagging documents. 
+**PRECONDITIONS:** <br> Logging in with a valid email/username and password is required for tagging documents. 
 <br>
 **ACTIONS:** 
 * Ali searches for the topic "Coronary artery disease".
@@ -60,7 +60,7 @@
 **ACTORS:** <br>User, System, Database
 **<br>ROLES:**
 <br> Ali is a cardiologist who wants to see what he has searched and tagged before. <br>
-**PRECONDITIONS:** <br> Logging in with a valid email/username and password is also required for activity viewing. 
+**PRECONDITIONS:** <br> Logging in with a valid email/username and password is required for activity viewing. 
 <br>
 **ACTIONS:** 
 * Ali selects the "Recent Activities" field from the left side of the main page. 
