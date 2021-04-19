@@ -14,7 +14,6 @@ The table below will represent how much time I spent on each process. It will be
 | `6` | Entrez utilities | 10min.|Getting used to Entrez |In progress |
 | `7` | Requirements | 30min.| Defining the requirements for the project | Done | 
 | `8` | Requirements Questionaries| 75min.| Defining possible questions for the project | Done | 
-| `9` | Scenarios| 150min.| Defining possible scenarios for the project | Done | 
-| `10` | Diagrams| 60min.| Drawing some diagrams to understand the project better| Done | 
-| `11` | Mock ups| 80min.| Creating some mock up screens to get better vision of the project| Done | 
-| Total| | 640min. |  |
+| `9` | Scenarios| 150min.| Defining possible scenarios for the project | Done |  
+| `10` | Mock ups| 80min.| Creating some mock up screens to get better vision of the project| Done | 
+| Total| | 580min. |  |
