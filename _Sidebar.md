@@ -2,7 +2,7 @@
  * [Time Tracking](https://github.com/selinkocakusak/swe573/wiki/Time-Tracking)
  * [Research](https://github.com/selinkocakusak/swe573/wiki/Research) 🔍
   * Requirements Elicitation
-    * [Requirements](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Document)
+    * [Requirements](https://github.com/selinkocakusak/swe573/wiki/Software-Requirements-Specification-Document)
     * [Requirements Questionaries](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionaries)
    * Requirements Validation
      * [Scenarios](https://github.com/selinkocakusak/swe573/wiki/Scenarios)
