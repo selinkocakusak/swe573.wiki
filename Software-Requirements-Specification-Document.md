@@ -1,11 +1,36 @@
-### Requirements Elicitation Document
+### 1. Purpose
 
 Scientific documents that are prepared by many authors across the world have a variety of definitions and have different aspects for specific topics. To conduct qualified research, it is always better to view most of the aspects and research. [PubMed](https://pubmed.ncbi.nlm.nih.gov/) is a well-known medical database that enables users to reach all the medical documents from authors with distinct backgrounds and specialties. That is great for someone to capture a deeper knowledge of a specific medical topic.
 
-### The Scope of the Project
+### 2. The Scope of the Project
 
-This Project mainly aims to extract scientific documents from Medical Domain and reach domain-specific concepts like anatomy, disease, and patients. The requirements for this project as follows:
-| No | <div align="left" > Requirements | 
+This Project mainly aims to extract scientific documents from Medical Domain and reach domain-specific concepts like anatomy, disease, and patients. 
+
+### 3. Glossary of Terms
+
+User: The person who uses the system. He/she has a personal valid account.
+Admin: The person who manages the system, makes decisions for further changes or improvements, and has the authorization to grant user access.
+Database: It is where the flow of information is stored.
+PubMed Database: PubMed is a medical database to reach medical documents.
+Entrez Utilities: It is a utility that allows users to enter all databases such as PubMed. 
+
+### 3. Intended Users
+
+Doctors,medical staff,medical researchers, admin.
+
+### 4. References
+* [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
+* [Entrez](https://www.ncbi.nlm.nih.gov/)
+* [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+
+### 5. Questionaries
+
+In the early stages of requirements elicitation, questionaries are important to uncover most of the requirements to avoid ambiguity and misunderstandings. It consists of open and closed questions. The terms, concepts, and boundaries of the domain should be well constructed and understood by the designer and all parties involved. Redundant, conflicting, repeating questions should be avoided. Questions should be well-organized, structured, detail-oriented so that there will be no missing parts.
+
+Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
+
+### 6. Requirements 
+| No | <div align="left" > Functional Requirements | 
 | --- | --- |
 ||  <div align="left" > **Login & Sign-up** |
 | ``1`` | User shall be able to create an account by filling in username, email address, and password fields. |
@@ -34,9 +59,8 @@ This Project mainly aims to extract scientific documents from Medical Domain and
 | `13` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|
 | `14`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|
 
+| No | <div align="left" > Non-functional Requirements | 
+| --- | --- |
+| ``1`` | |
 
-### Questionaries
 
-In the early stages of requirements elicitation, questionaries are important to uncover most of the requirements to avoid ambiguity and misunderstandings. It consists of open and closed questions. The terms, concepts, and boundaries of the domain should be well constructed and understood by the designer and all parties involved. Redundant, conflicting, repeating questions should be avoided. Questions should be well-organized, structured, detail-oriented so that there will be no missing parts.
-
-Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
