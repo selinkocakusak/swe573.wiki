@@ -31,7 +31,7 @@ In the early stages of requirements elicitation, questionaries are important to 
 Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
 
 ### 6. Requirements 
-| No | <div align="left" > Functional Requirements | 
+| No | <div align="left" > User Requirements | 
 | --- | --- |
 ||  <div align="left" > **Login & Sign-up** |
 | ``1`` | User shall be able to create an account by filling in username, email address, and password fields. |
@@ -42,23 +42,24 @@ Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe5
 | `2` | User shall be granted access with the approval of admin.|
 | |  `2.1.`  System shall notify admin via mail for sign-up requests. |
 | |  `2.2.`  System shall show sign-up requests in the activity panel of admin's view. |
-| `3` |System shall record registration information of the user to the database.|
+| `3` |User shall have a view panel for activities in accordance with preferences.|
+||  <div align="left" > **System Requirements** |
+| `4` |System shall record registration information of the user to the database.|
 ||  **Searching** |
-| `4` |System shall enable users to make a basic search.|
-| `5` |System shall enable users to make an advanced search.|
-| `6` |User shall be able to search by filtering title, abstract, authors, and keywords.|
-| `7` |User shall be notified if the search topic is not available.|
-| `8` |System shall enable users to search multi-word keywords without separating the keywords (E.g.Separation Anxiety Disorder)|	
-| |  `8.1.` System shall differentiate multi-word terms with merged solo terms.|
+| `5` |System shall enable the user to make a basic search.|
+| `6` |System shall enable the user to make an advanced search.|
+| `7` |System shall enable users to search by filtering title, abstract, authors, and keywords.|
+| `8` |System shall notify if the search topic is not available.|
+| `9` |System shall enable users to search multi-word keywords without separating the keywords (E.g.Separation Anxiety Disorder)|	
+| |  `9.1.` System shall differentiate multi-word terms with merged solo terms.|
 ||   **Activity** |
-| `9` |User shall be informed of new activities through the W3C Activity Stream 2.0.|
-| `10` |User shall have a view panel for activities in accordance with preferences.|
+| `9` |Sytem shall inform of new activities through the W3C Activity Stream 2.0.|
 ||   **Tagging** |
-| `11` |System shall enable users to tag documents from [PubMed](https://pubmed.ncbi.nlm.nih.gov/).|
-| `12` |User shall be able to create semantic tags.|
-| |  `12.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|
-| `13` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|
-| `14`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|
+| `10` |System shall enable users to tag documents from [PubMed](https://pubmed.ncbi.nlm.nih.gov/).|
+| `11` |User shall be able to create semantic tags.|
+| |  `11.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|
+| `12` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|
+| `13`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|
 
 | No | <div align="left" > Non-functional Requirements | 
 | --- | --- |
