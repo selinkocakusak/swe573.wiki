@@ -9,9 +9,9 @@ This Project mainly aims to extract scientific documents from Medical Domain and
 ### 3. Glossary of Terms
 | No | <div align="left" > Glossary | 
 | --- | --- |
-| `User` | The person who uses the system. He/she has a personal valid account. |
-| `Admin` | The person who manages the system, makes decisions for further changes or improvements, and has the authorization to grant user access. |
-|`Database` |It is where the flow of information is stored.|
+| `User`         | The person who uses the system. He/she has a personal valid account. |
+| `Admin`        | The person who manages the system, makes decisions for further changes or improvements, and has the authorization to grant user access. |
+|`Database`        |It is where the flow of information is stored.|
 |`PubMed Database` | PubMed is a medical database to reach medical documents. |
 |` Entrez Utilities` | It is a utility that allows users to enter all databases such as PubMed. |
 
