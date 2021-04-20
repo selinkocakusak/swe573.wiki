@@ -31,27 +31,27 @@ In the early stages of requirements elicitation, questionaries are important to 
 Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
 
 ### 6. Requirements 
-| No | <div align="left" > User Requirements | 
-| --- | --- |
-||  <div align="left" > **Login & Sign-up** |
-| ``1`` | User shall be able to create an account by filling in username, email address, and password fields. |
-| |  `1.1.`  System shall throw an exception message if the username is already taken. |
-| |  `1.2.`  System shall throw an exception message if the same email address exists. |
-| |  `1.3.`  System shall throw an exception message if the email address is not valid. |
-| |  `1.4.`  System shall throw an exception message if the password does not match with the password criteria. |
-| `2` | User shall be granted access with the approval of admin.|
-| |  `2.1.`  System shall notify admin via mail for sign-up requests. |
-| |  `2.2.`  System shall show sign-up requests in the activity panel of admin's view. |
-| `3` |User shall have a view panel for activities in accordance with preferences.|
-||  <div align="left" > **System Requirements** |
-| `4` |System shall record registration information of the user to the database.|
-||  **Searching** |
-| `5` |System shall enable the user to make a basic search.|
-| `6` |System shall enable the user to make an advanced search.|
-| `7` |System shall enable users to search by filtering title, abstract, authors, and keywords.|
-| `8` |System shall notify if the search topic is not available.|
-| `9` |System shall enable users to search multi-word keywords without separating the keywords (E.g.Separation Anxiety Disorder)|	
-| |  `9.1.` System shall differentiate multi-word terms with merged solo terms.|
+| No | <div align="left" > User Requirements |  |
+| --- | --- |--- |
+| ``1`` | User shall be able to create an account by filling in username, email address, and password fields. |Login & Sign-up |
+| |  `1.1.`  System shall throw an exception message if the username is already taken. |Login & Sign-up |
+| |  `1.2.`  System shall throw an exception message if the same email address exists. |Login & Sign-up |
+| |  `1.3.`  System shall throw an exception message if the email address is not valid. |Login & Sign-up |
+| |  `1.4.`  System shall throw an exception message if the password does not match with the password criteria. |Login & Sign-up |
+| `2` | User shall be granted access with the approval of admin.|Login & Sign-up |
+| |  `2.1.`  System shall notify admin via mail for sign-up requests. |Login & Sign-up |
+| |  `2.2.`  System shall show sign-up requests in the activity panel of admin's view. |Login & Sign-up |
+| `3` |User shall have a view panel for activities in accordance with preferences.|Activity|
+
+| No | <div align="left" > System Requirements |  |
+| --- | --- |--- |
+| `1` |System shall record registration information of the user to the database.|Login & Sign-up |
+| `5` |System shall enable the user to make a basic search.|Searching|
+| `6` |System shall enable the user to make an advanced search.|Searching|
+| `7` |System shall enable users to search by filtering title, abstract, authors, and keywords.|Searching|
+| `8` |System shall notify if the search topic is not available.|Searching|
+| `9` |System shall enable users to search multi-word keywords without separating the keywords (E.g.Separation Anxiety Disorder)|Searching|	
+| |  `9.1.` System shall differentiate multi-word terms with merged solo terms.|Searching|
 ||   **Activity** |
 | `9` |Sytem shall inform of new activities through the W3C Activity Stream 2.0.|
 ||   **Tagging** |
