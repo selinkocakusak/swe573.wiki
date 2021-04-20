@@ -31,16 +31,17 @@ In the early stages of requirements elicitation, questionaries are important to 
 Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
 
 ### 6. Requirements 
+### Functional Requirements
 | No | <div align="left" > User Requirements |  |
 | --- | --- |--- |
 | `1` | User shall be able to create an account by filling in username, email address, and password fields. |Login & Sign-up |
 | `2` | User shall be able to make a basic search.|Searching|
-| `3` |User shall be able to make an advanced search if the login is successful.|Searching|
+| `3` |User shall be able to make an advanced search if the login is successful.| Searching|
 | `4` |User shall be able to search by filtering title, abstract, authors, and keywords if the login is successful.|Searching|
 | `5` |User shall be able to search multi-word keywords without separating the keywords if the login is successful.| Searching|
 | `6` |User shall be able to tag documents from [PubMed](https://pubmed.ncbi.nlm.nih.gov/) if the login is successful.|Tagging|
-| `7` |User shall be able to create semantic tags.|Tagging|
-| `8` |User shall have a view panel for activities in accordance with preferences.|Activity|
+| `7` |User shall be able to create semantic tags if the login is successful.|Tagging|
+| `8` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
@@ -64,8 +65,30 @@ Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe5
 | `10` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|Tagging|
 | `11`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|Tagging|
 
-| No | <div align="left" > Non-functional Requirements | 
+### Non-functional Requirements
+|  | <div align="left" > Availability and Reliability Requirements | 
 | --- | --- |
-| ``1`` | |
+| ``1`` | System shall be up and running 24/7.|
+| ``2`` | Software updates shall be applied not more than once a month.|
+| |  `2.1.`System shall show a message and length of time for the updates.|
+| ``3`` | System shall be in English.|
+| ``4`` | System shall have a defect rate less than 2%.|
 
+|  | <div align="left" > Portability Requirements | 
+| --- | --- |
+| ``1`` | System shall be available in Web Browser.|
 
+|  | <div align="left" > Performance Requirements | 
+| --- | --- |
+| ``1`` | System shall retrieve documents up to and equal to 5 seconds.|
+| ``2`` | System shall allow users to tag up to and equal to 5 seconds.|
+
+|  | <div align="left" > Confidentiality Requirements | 
+| --- | --- |
+| ``1`` | System shall not share user data with 3rd parties.|
+
+|  | <div align="left" > Usability Requirements | 
+| --- | --- |
+| `1` | System shall provide the option to tag documents.|
+| `2` | System shall provide the latest activities of users.|
+| `3` | System shall send tag notifications to users upon their searches.|
