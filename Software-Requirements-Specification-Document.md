@@ -1,4 +1,29 @@
-### Requirements 
+### 1. Purpose
+Scientific documents that are prepared by many authors across the world have a variety of definitions and have different aspects for specific topics. To conduct qualified research, it is always better to view most of the aspects and research. [PubMed](https://pubmed.ncbi.nlm.nih.gov/) is a well-known medical database that enables users to reach all the medical documents from authors with distinct backgrounds and specialties. That is great for someone to capture a deeper knowledge of a specific medical topic.
+### 2. The Scope of the Project
+This Project mainly aims to extract scientific documents from Medical Domain and reach domain-specific concepts like anatomy, disease, and patients. 
+### 3. Glossary of Terms
+| No | <div align="left" > Glossary | 
+| --- | --- |
+| `User` | The person who uses the system. He/she has a personal valid account. |
+| `Admin` | The person who manages the system, makes decisions for further changes or improvements, and has the authorization to grant user access. |
+|`Database` |It is where the flow of information is stored.|
+| `User`         | The person who uses the system. He/she has a personal valid account. |
+| `Admin`        | The person who manages the system, makes decisions for further changes or improvements, and has the authorization to grant user access. |
+|`Database`        |It is where the flow of information is stored.|
+|`PubMed Database` | PubMed is a medical database to reach medical documents. |
+|` Entrez Utilities` | It is a utility that allows users to enter all databases such as PubMed. |
+
+### 4. Intended Users
+Doctors, medical staff, medical researchers, admin.
+### 5. References
+* [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
+* [Entrez](https://www.ncbi.nlm.nih.gov/)
+* [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+### 6. Questionaries
+In the early stages of requirements elicitation, questionaries are important to uncover most of the requirements to avoid ambiguity and misunderstandings. It consists of open and closed questions. The terms, concepts, and boundaries of the domain should be well constructed and understood by the designer and all parties involved. Redundant, conflicting, repeating questions should be avoided. Questions should be well-organized, structured, detail-oriented so that there will be no missing parts.
+Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Questionnaires).
+### 7. Requirements 
 ### Functional Requirements
 | No | <div align="left" > User Requirements |  |
 | --- | --- |--- |
@@ -33,4 +58,30 @@
 | `10` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|Tagging|
 | `11`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|Tagging|
 
+### Non-functional Requirements
+|  | <div align="left" > Availability and Reliability Requirements | 
+| --- | --- |
+| ``1`` | System shall be up and running 24/7.|
+| ``2`` | Software updates shall be applied not more than once a month.|
+| |  `2.1.`System shall show a message and length of time for the updates.|
+| ``3`` | System shall be in English.|
+| ``4`` | System shall have a defect rate less than 2%.|
 
+|  | <div align="left" > Portability Requirements | 
+| --- | --- |
+| ``1`` | System shall be available in Web Browser.|
+
+|  | <div align="left" > Performance Requirements | 
+| --- | --- |
+| ``1`` | System shall retrieve documents up to and equal to 5 seconds.|
+| ``2`` | System shall allow users to tag up to and equal to 5 seconds.|
+
+|  | <div align="left" > Confidentiality Requirements | 
+| --- | --- |
+| ``1`` | System shall not share user data with 3rd parties.|
+
+|  | <div align="left" > Usability Requirements | 
+| --- | --- |
+| `1` | System shall provide the option to tag documents.|
+| `2` | System shall provide the latest activities of users.|
+| `3` | System shall send tag notifications to users upon their searches.|
