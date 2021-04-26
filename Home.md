@@ -10,7 +10,7 @@
 * #### You can also find [Research](https://github.com/selinkocakusak/swe573/wiki/Research). ✔
 
 ### Requirements Elicitation:
-* #### Please find [Requirements Elicitation](https://github.com/selinkocakusak/swe573/wiki/Requirements-Elicitation-Document) document for the project. ✔
+* #### Please find [Requirements Elicitation](https://github.com/selinkocakusak/swe573/wiki/Requirements) document for the project. ✔
 
 ### Requirements Validation:
 * #### Please find [Requirements Validation](https://github.com/selinkocakusak/swe573/wiki/Scenarios) document for the project. ✔
