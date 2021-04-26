@@ -7,4 +7,4 @@
    * Requirements Validation
      * [Scenarios](https://github.com/selinkocakusak/swe573/wiki/Scenarios)
      * [Mock ups](https://github.com/selinkocakusak/swe573/wiki/Mock-ups)
-
+   * Software Design
