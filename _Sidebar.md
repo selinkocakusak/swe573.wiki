@@ -12,3 +12,4 @@
 
      * [Use Case Diagrams](https://github.com/selinkocakusak/swe573/wiki/Use-Case-Diagrams)
      * [Class Diagram](https://github.com/selinkocakusak/swe573/wiki/Class-Diagram)
+     * [Sequence Diagrams](https://github.com/selinkocakusak/swe573/wiki/Sequence-Diagrams)
