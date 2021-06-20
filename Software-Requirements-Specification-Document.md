@@ -28,13 +28,12 @@ Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe5
 | No | <div align="left" > User Requirements |  |
 | --- | --- |--- |
 | `1` | User shall be able to create an account by filling in username, email address, and password fields. |Login & Sign-up |
-| `2` | User shall be able to make a basic search.|Searching|
-| `3` |User shall be able to make an advanced search if the login is successful.| Searching|
-| `4` |User shall be able to search by filtering title, abstract, authors, and keywords if the login is successful.|Searching|
-| `5` |User shall be able to search multi-word keywords without separating the keywords if the login is successful.| Searching|
-| `6` |User shall be able to tag documents from [PubMed](https://pubmed.ncbi.nlm.nih.gov/) if the login is successful.|Tagging|
-| `7` |User shall be able to create semantic tags if the login is successful.|Tagging|
-| `8` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
+| `2` |User shall be able to make an advanced search if the login is successful.| Searching|
+| `3` |User shall be able to search by filtering title, abstract, authors, and keywords if the login is successful.|Searching|
+| `4` |User shall be able to search multi-word keywords without separating the keywords if the login is successful.| Searching|
+| `5` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
+| `6` |User shall be able to create semantic tags if the login is successful.|Tagging|
+| `7` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
