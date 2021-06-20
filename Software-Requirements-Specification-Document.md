@@ -51,11 +51,11 @@ Here is the link for the [Questionnaires](https://github.com/selinkocakusak/swe5
 | `6` |System shall enable users to search multi-word keywords without separating the keywords (E.g.Separation Anxiety Disorder)|Searching|	
 | |  `6.1.` System shall differentiate multi-word terms with merged solo terms.|Searching|
 | `7` |Sytem shall inform of new activities through the W3C Activity Stream 2.0.|Activity|
-| `8` |System shall enable users to tag documents from [PubMed](https://pubmed.ncbi.nlm.nih.gov/).|Tagging|
+| `8` |System shall enable users to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|Tagging|
 | `9` |System shall allow users to create semantic tags.|Tagging|
 | |  `9.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|Tagging|
-| `10` |System shall allow tags only with the proof of concept such as title, abstract, authors, and keywords retrieved from PubMed.|Tagging|
-| `11`|System shall gather article information with the help of the [Entrez utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/).|Tagging|
+| `10` |System shall allow tags only with the proof of concept such as title, and keywords retrieved from PubMed.|Tagging|
+
 
 ### Non-functional Requirements
 |  | <div align="left" > Availability and Reliability Requirements | 
